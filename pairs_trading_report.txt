@@ -1,0 +1,108 @@
+=================================================================
+  STATISTICAL ARBITRAGE — MULTI-PAIR PORTFOLIO
+  Walk-Forward Out-of-Sample Performance Report
+=================================================================
+
+  IMPORTANT: Benchmark Comparison Caveat
+─────────────────────────────────────────────────────────────────
+  The pairs strategy is DOLLAR-NEUTRAL (net market exposure ≈ 0).
+  Buy & Hold is FULLY INVESTED (market exposure = 100%).
+  Direct return comparison is misleading — they use different
+  capital bases. Compare SHARPE RATIOS, not absolute returns.
+  A market-neutral Sharpe > 1.0 is excellent regardless of
+  whether absolute return exceeds a long-only benchmark.
+
+─────────────────────────────────────────────────────────────────
+  PORTFOLIO PERFORMANCE (OOS — All Folds Combined)
+─────────────────────────────────────────────────────────────────
+  Strategy                    : Multi-Pair Portfolio
+  Period                      : 2017-01-04 → 2026-01-09
+  Annualized Return           : +0.09%
+  Annualized Volatility       : 2.68%
+  Sharpe Ratio                : -1.447
+  Sortino Ratio               : -0.678
+  Calmar Ratio                : 0.011
+  Max Drawdown                : -8.30%
+  Total Return                : +0.80%
+  Active Days                 : 2253
+  Trade Count                 : 59
+  Win Rate                    : 40.6%
+
+─────────────────────────────────────────────────────────────────
+  BENCHMARK: EQUAL-WEIGHT BUY & HOLD (UNIVERSE)
+─────────────────────────────────────────────────────────────────
+  Strategy                    : Buy & Hold (universe equal-weight)
+  Period                      : 2017-01-05 → 2026-01-09
+  Annualized Return           : +16.96%
+  Annualized Volatility       : 17.74%
+  Sharpe Ratio                : 0.747
+  Sortino Ratio               : 0.869
+  Calmar Ratio                : 0.474
+  Max Drawdown                : -35.79%
+  Total Return                : +308.99%
+  Active Days                 : 2266
+  Trade Count                 : 0
+  Win Rate                    : 56.3%
+
+  RISK-ADJUSTED COMPARISON
+─────────────────────────────────────────────────────────────────
+  Portfolio Sharpe  : -1.447
+  Benchmark Sharpe  : 0.747
+  Delta Sharpe      : -2.194
+
+─────────────────────────────────────────────────────────────────
+  PER-PAIR PERFORMANCE
+─────────────────────────────────────────────────────────────────
+  Pair          Sharpe  Ann.Ret   MaxDD  Trades Flag
+  ──────────── ─────── ──────── ─────── ─────── ───────────────
+  HD/TJX        -1.668   +0.45%  -1.03%       2 * LOW TRADES
+  HON/MMM       -2.630   +0.06%  -0.76%       1 * LOW TRADES
+  V/BLK         -0.915   +2.36%  -0.10%       1 * LOW TRADES
+  DUK/SRE       -0.866   +2.61%  -0.10%       1 * LOW TRADES
+  MSFT/MA       -0.497   +2.96%  -1.24%       8 
+  PFE/AMGN      -2.059   +0.45%  -1.34%       4 * LOW TRADES
+  MS/BLK        -1.691   +1.97%  -0.10%       2 * LOW TRADES
+  MSFT/CRM      -0.673   +1.90%  -1.07%       6 
+  EOG/OXY       -2.268   -2.36%  -2.19%       3 * LOW TRADES
+  CRM/MA         0.712   +6.94%  -1.44%       6 
+  CRM/ISRG      -0.153   +3.71%  -0.10%       1 * LOW TRADES
+  NEE/SO        -0.460   +1.19%  -2.74%       5 
+  PG/XEL        -6.140   -2.51%  -1.25%       1 * LOW TRADES
+  MA/PLD         0.520   +5.57%  -0.10%       1 * LOW TRADES
+  ISRG/SHW      -3.183   -6.27%  -4.02%       4 * LOW TRADES
+  SBUX/HON      -0.295   +2.81%  -1.15%       4 * LOW TRADES
+  TJX/CB         0.609   +8.22%  -2.48%       5 
+  BAC/SPG       -1.569   -7.25%  -6.45%       4 * LOW TRADES
+  EOG/SLB       -0.915   -1.30%  -5.03%       3 * LOW TRADES
+  XOM/MPC       -1.150   -2.39%  -3.16%       3 * LOW TRADES
+  AEP/XEL       -3.538   -6.54%  -4.07%       8 
+  V/MA          -3.472   -2.99%  -3.31%       7 
+  COP/EOG       -2.346   +1.81%  -0.10%       2 * LOW TRADES
+  AEP/SRE       -5.116   -2.67%  -1.34%       1 * LOW TRADES
+  DUK/AEP       -3.912   +1.15%  -0.10%       1 * LOW TRADES
+  * Fewer than 5 trades — statistically unreliable, interpret with caution.
+
+─────────────────────────────────────────────────────────────────
+  FOLD SUMMARY
+─────────────────────────────────────────────────────────────────
+ Fold  N_pairs                             Pairs  Portfolio_OOS_Sharpe
+    1        1                            HD/TJX                -1.668
+    2        2                    HON/MMM, V/BLK                -2.382
+    3        1                           DUK/SRE                -0.866
+    4        2                 MSFT/MA, PFE/AMGN                -0.647
+    5        4 MS/BLK, MSFT/CRM, EOG/OXY, CRM/MA                -1.299
+    6        2                 CRM/ISRG, MSFT/MA                -1.691
+    7        1                            NEE/SO                -0.460
+    8        2                    PG/XEL, MA/PLD                -1.675
+    9        0                              none                 0.000
+   10        1                          ISRG/SHW                -3.183
+   11        2                  SBUX/HON, TJX/CB                 0.383
+   12        2                  BAC/SPG, EOG/SLB                -1.858
+   13        1                           XOM/MPC                -1.150
+   14        0                              none                 0.000
+   15        2                     AEP/XEL, V/MA                -4.597
+   16        3            COP/EOG, AEP/SRE, V/MA                -5.519
+   17        0                              none                 0.000
+   18        1                           DUK/AEP                -3.912
+
+=================================================================
